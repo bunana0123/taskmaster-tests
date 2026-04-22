@@ -1,0 +1,5 @@
+Flask==2.3.3
+Flask-SQLAlchemy==3.0.5  #Flask 官方推荐的数据库操作工具
+Flask-CORS==4.0.0 #专门用来解决前端跨域报错
+PyJWT==2.8.0
+bcrypt==4.0.1  #专门用来给密码「加密」的安全工具

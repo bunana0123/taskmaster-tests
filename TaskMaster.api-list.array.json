@@ -1,0 +1,108 @@
+[
+  {
+    "name": "Health Check",
+    "method": "GET",
+    "url": "{{baseUrl}}/api/health",
+    "headers": {},
+    "query": {},
+    "body": null
+  },
+  {
+    "name": "Register",
+    "method": "POST",
+    "url": "{{baseUrl}}/api/register",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "query": {},
+    "body": {
+      "username": "{{username}}",
+      "password": "{{password}}",
+      "email": "{{email}}"
+    }
+  },
+  {
+    "name": "Login",
+    "method": "POST",
+    "url": "{{baseUrl}}/api/login",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "query": {},
+    "body": {
+      "username": "{{username}}",
+      "password": "{{password}}"
+    }
+  },
+  {
+    "name": "Get Tasks",
+    "method": "GET",
+    "url": "{{baseUrl}}/api/tasks",
+    "headers": {
+      "Authorization": "Bearer {{token}}"
+    },
+    "query": {},
+    "body": null
+  },
+  {
+    "name": "Get Tasks By Status",
+    "method": "GET",
+    "url": "{{baseUrl}}/api/tasks",
+    "headers": {
+      "Authorization": "Bearer {{token}}"
+    },
+    "query": {
+      "status": "pending"
+    },
+    "body": null
+  },
+  {
+    "name": "Create Task",
+    "method": "POST",
+    "url": "{{baseUrl}}/api/tasks",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer {{token}}"
+    },
+    "query": {},
+    "body": {
+      "title": "{{taskTitle}}",
+      "description": "{{taskDescription}}"
+    }
+  },
+  {
+    "name": "Update Task",
+    "method": "PUT",
+    "url": "{{baseUrl}}/api/tasks/{{task_id}}",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer {{token}}"
+    },
+    "query": {},
+    "body": {
+      "title": "{{updatedTaskTitle}}",
+      "description": "{{updatedTaskDescription}}",
+      "status": "pending"
+    }
+  },
+  {
+    "name": "Complete Task",
+    "method": "POST",
+    "url": "{{baseUrl}}/api/tasks/{{task_id}}/complete",
+    "headers": {
+      "Authorization": "Bearer {{token}}"
+    },
+    "query": {},
+    "body": null
+  },
+  {
+    "name": "Delete Task",
+    "method": "DELETE",
+    "url": "{{baseUrl}}/api/tasks/{{task_id}}",
+    "headers": {
+      "Authorization": "Bearer {{token}}"
+    },
+    "query": {},
+    "body": null
+  }
+]
